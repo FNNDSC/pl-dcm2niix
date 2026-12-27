@@ -2210,7 +2210,7 @@ packages:
 - pypi: ./
   name: pl-dcm2niix
   version: 0.0.0+unknown
-  sha256: c08aaf63d623e3fb6dc5def08d8f3075406ea64b0915d19b255cbbe3fddd50c2
+  sha256: 1aaeb0181bfb92196306297ed7abe6e29148a631a652fafb6bb5bf3e94bd2668
   requires_dist:
   - chris-plugin==0.4.0
   - loguru>=0.7.3,<0.8

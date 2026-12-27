@@ -2,8 +2,13 @@
 authors = [{name = "Jennings Zhang", email = "jennings.zhang@childrens.harvard.edu"}]
 dependencies = ["chris-plugin==0.4.0", "loguru>=0.7.3,<0.8"]
 name = "pl-dcm2niix"
+description = "Convert DICOM images to NIfTI with dcm2niix, optionally decompressing JPEG input with dcmdjpeg."
+license = { text = "MIT" }
 requires-python = ">= 3.11"
 version = "0.0.0+unknown"
+
+[project.urls]
+Documentation = "https://github.com/FNNDSC/pl-dcm2niix#readme"
 
 [project.scripts]
 dcm2niixw = "dcm2niixw:main"
